@@ -1,0 +1,861 @@
+{
+  "change-language": "Change language",
+  "welcome": "Welcome to my application",
+  "skip": "Skip",
+  "search": "Search for what you need...",
+  "other": "Other",
+  "steps": "Steps",
+  "your_state": "Your status",
+  "Error": {
+    "somthing_went_wrong": "Something went wrong. Please try again",
+    "buttonPrimary": "Try again",
+    "buttonSecondary": "Contact support for other payment methods",
+    "ErrorText": "There was an issue with your payment method. Please verify the entered information or try another payment method.",
+    "we_sorry": "We're sorry",
+    "we_dont_have_product": "We don't have that product, but you can access a medical consultation and ask for an alternative"
+  },
+  "form": {
+    "email": "Email",
+    "password": "Password",
+    "cell_phone": "Cell phone",
+    "confirm_your_password": "Confirm your password",
+    "cnf_password_8_charcters": "Password must be at least 8 characters",
+    "password_8_Characters": "Password must be at least 8 characters",
+    "password_not_match": "Passwords don't match",
+    "confirmed_password_required": "Confirm password is a required field"
+  },
+  "ServiciesEasyMd": "EasyMD Services",
+  "welcome_screen": {
+    "welcome_to_easyMD": "Welcome to EasyMD",
+    "start_taking_better_care": "Taking care of yourself has never been easier. \nRegister or access your account.",
+    "or_login_width": "or login with:",
+    "by_continuing_you_are_agreeing": "By continuing, you agree to the ",
+    "terms_and_conditions": "Terms and conditions ",
+    "and_the": "and the ",
+    "privacy_policy": "Privacy policy",
+    "by_easyMD": " of EasyMD",
+    "select_country": "Select your country",
+    "select_nationality": "Select nationality"
+  },
+  "SplashScreen": {
+    "enjoy_unlimited_consultations": "Enjoy Unlimited Consultations with doctors and psychologists",
+    "access_a_directory_with_the_best": "Access a directory with the best specialists",
+    "rceive_your_pharmacy": "Receive your pharmacy, lab and more, right at your home."
+  },
+  "SignUp": {
+    "add_your_data": "Add your information",
+    "or_login": "Or login",
+    "phone_number_validation": "Phone number is not valid.",
+    "nationality_validation": "Nationality is required",
+    "success": "Successful registration",
+    "apple_signin_failed": "Apple Sign-In failed - no identify token returned",
+    "gender_validation": "ID type is required"
+  },
+  "medical_history": {
+    "heading": "Tell us about your \nMedical Conditions",
+    "allergies_label": "Medication allergies",
+    "condition_label": "Medical conditions",
+    "login": "Back to Medical Record",
+    "allergies_search_placeholder": "Search allergies",
+    "condition_search_placeholder": "Search conditions",
+    "condition_placeholder": "Medical conditions"
+  },
+  "forget_password": {
+    "heading": "Password reset",
+    "message": "We've sent you an email with a link to reset your password."
+  },
+  "changePassword": {
+    "heading": "Password change",
+    "message": "We've sent you an email with a link to change your password, don't forget to check your spam",
+    "current": "Current password",
+    "new": "New password",
+    "confirm": "Confirm Password"
+  },
+  "personal": {
+    "name": "Name",
+    "last_name": "Last name",
+    "birth_date": "Birth date",
+    "complete_your_medical_record": "Complete your Medical Record",
+    "identification_card": "ID *",
+    "gender": "Gender",
+    "sex": "Sex",
+    "female": "Female",
+    "nationality": "Nationality",
+    "male": "Male",
+    "height": "Height",
+    "meters": "Meters",
+    "weight": "Weight",
+    "pounds": "Pounds",
+    "blood_type": "Blood type",
+    "following": "Next",
+    "habits": "Habits",
+    "return_topersonal": "Back to Personal Data",
+    "residence": "Country of residence",
+    "blood_type_alt": "Blood group"
+  },
+  "MoreMedicalInfo": {
+    "ready": "Ready!",
+    "welcome_to_easyMD": "Welcome to EasyMD"
+  },
+  "dashboard": {
+    "hello": "Hello",
+    "lab_placeholder": "Dental cleanings...",
+    "clinic_placeholder": "Search your services",
+    "fisiotheripia_placeholder": "Vitamins, Ointment...",
+    "about_your_day": "About your day",
+    "Estresado": "Stressed",
+    "services_EasyMd": "EasyMD Services",
+    "services_Consultas": "Immediate Consultations",
+    "Consultant_24/7": "24/7 Medical Consultation",
+    "pshycologist_consultant": "Unlimited psychological consultations",
+    "pediatric_coosultant": "Immediate pediatric consultations",
+    "Pharmacy": "Pharmacies",
+    "Easylab": "Easylab",
+    "Imaging": "Imaging",
+    "Agenda_con_Especialistas": "Schedule with Specialists",
+    "Clinic": "Clinics",
+    "Physiotherapy": "Physiotherapy",
+    "odontology": "Dentistry",
+    "Wellness": "Wellness",
+    "Vital_Signs": "Vital Signs",
+    "Meditate": "Meditate",
+    "Order_again": "Order again!",
+    "need_today": "Search for what you need...",
+    "no_search_item": "We didn't find results for \n your search. Please try again.",
+    "bundles": "Bundles",
+    "active_appointment": "You have an ongoing consultation",
+    "go_back": "Go back",
+    "get_medical_plan": "Get your medical plan here",
+    "view_plans": "View plans",
+    "no_active_plan_title": "Oops! You don't have an active plan",
+    "no_active_plan_message": "If you want to access this service, you must purchase a plan",
+    "go_to_plans": "Go to my plans",
+    "single_consultation_message": "You can make a consultation without buying a plan by paying the consultation price",
+    "buy_consultation": "Buy individual consultation",
+    "see_all": "See all",
+    "see_less": "See less"
+  },
+  "Cart": {
+    "Trolley": "Cart",
+    "Family_Pharmacy": "Family Pharmacy",
+    "Confirm_order": "Confirm your order",
+    "confirm_appointment": "Confirm your appointment",
+    "subTotal": "Subtotal",
+    "discount": "EasyMD Discount",
+    "shipping": "Shipping",
+    "total": "Total",
+    "summary_Order": "Order Summary",
+    "trolley": "Cart",
+    "family_pharmacy": "Family Pharmacy",
+    "offerDescription": "Get an EasyMD plan and start saving.",
+    "offerTitle": "Psst! You could save",
+    "pay_now": "Pay now"
+  },
+  "Header": {
+    "Pharmacy": "Pharmacies"
+  },
+  "Search": {
+    "search_item": "What do you need today?"
+  },
+  "Pharmacy": {
+    "top_Rated": "Top Rated",
+    "no_Data": "We didn't find nearby pharmacies.",
+    "order_Heading": "Let us know how your \n order was!",
+    "service_heading": "How was the service?",
+    "recommend": "Would you recommend EasyMD?",
+    "leave_comment": "Leave us your comments"
+  },
+  "Laboratory": {
+    "no_Data": "We didn't find nearby laboratories."
+  },
+  "primary_Button": {
+    "save": "Save",
+    "Add_to_cart": "Add to Cart",
+    "Buy_now": "Buy now",
+    "save_changes": "Save changes",
+    "change_password": "Change your password",
+    "following": "Next",
+    "to_schedule": "Add",
+    "sig": "sig",
+    "track_order": "Track your order",
+    "contact_support": "Contact support",
+    "start_your_phsyco_consultion": "Start your psychological consultation",
+    "add_new_address": "Add a new address",
+    "add_other_address": "Add a new address",
+    "eliminate": "Delete",
+    "history": "History",
+    "cancel": "Cancel",
+    "salir": "Exit",
+    "continue": "Continue",
+    "begin": "Start",
+    "login": "Login",
+    "go_appointment": "Schedule your appointment",
+    "go_for_coupon": "Add to Cart",
+    "dounload_your_coupon": "Download your coupon",
+    "see_plan": "Check our plans",
+    "pay_now": "Pay now",
+    "rate_order": "Rate the purchase",
+    "go_to_address": "Go to My Addresses.",
+    "ready": "Ready"
+  },
+  "pedometer": {
+    "pedometer": "Pedometer",
+    "your_activity_today": "Your activity today",
+    "steps_today": "Your steps today!",
+    "steps": "Steps",
+    "achievement": "Your achievements",
+    "message": "Reaching up to 10,000 steps a day is an investment in your health. Walk regularly and reduce the risk of chronic diseases.",
+    "monday": "Monday 2/10",
+    "tuesday": "Tuesday 3/10",
+    "wednesday": "Wednesday 4/10",
+    "thursday": "Thursday 5/10",
+    "friday": "Friday 6/10",
+    "saturday": "Saturday 7/10",
+    "sunday": "Sunday 8/10",
+    "total_steps_this_week": "Total steps this week"
+  },
+  "medical_consult": {
+    "appointment": "Medical consultation",
+    "almost_there": "We're almost with you!",
+    "query_reason": "Tell us the reason for your consultation *",
+    "contact_method": "Contact method*",
+    "video_call": "Video call",
+    "doctor_message": "To provide you with better care, we will share your medical record with the doctor who will be attending to you.",
+    "start_medical_consultion": "Start medical consultation",
+    "update_your_medical_record": "Update your medical record",
+    "chat": "Chat",
+    "discription": "To provide you with better care, we will share your medical record with the doctor who will be attending to you.",
+    "error": "This field cannot be empty.",
+    "add_beneficiary": "Add beneficiary",
+    "pay_consultation": "Pay medical consultation",
+    "try_also": "Try anyway",
+    "method_of_contact": "Contact method*",
+    "for_whom": "For whom is the consultation?",
+    "share_medical_record": "To provide you with better care, \n we will share your medical record with the doctor \n who will be attending to you.",
+    "no_beneficiaries": "You don't have registered minor beneficiaries. \n Please add a beneficiary to continue."
+  },
+  "Login": {
+    "login": "Login",
+    "password": "Password *",
+    "forget_password": "Forgot your password?",
+    "enter_email": "Enter your email",
+    "reset_password": "Reset your password",
+    "success": "Successful login",
+    "failed": "Incorrect credentials"
+  },
+  "mood_tracker": {
+    "state": "Status",
+    "feel_today": "How do you feel today?",
+    "week_mood": "Your weekly mood",
+    "status_history": "Status history",
+    "no_data_exist": "No records available",
+    "happy": "Happy",
+    "normal": "Normal",
+    "stress": "Stressed",
+    "sad": "Sad",
+    "Angry": "Angry",
+    "stress_and_sad_heading": "Can we help you?",
+    "happy_and_normal_heading": "Great!",
+    "stres_and_sad_message": "Our latest reading indicates an emotion you can discuss with a psychologist to feel better. Remember you have unlimited consultations.",
+    "happy_and_normal_message": "We're glad to know you feel this way. Keep entering your daily records to have information that allows us to take care of your mental health.",
+    "angry_message": "Our latest reading indicates you are 'angry', all emotions are valid. Remember you have access to unlimited psychological consultations within our app. Schedule your appointment and change your mood to happy",
+    "not_data": "No existing data",
+    "last_scan": "Last reading:"
+  },
+  "profile": {
+    "easyMd_profile": "Your EasyMD profile",
+    "identifyCode": "Identification Number *",
+    "profile_data": "My data",
+    "medical_data": "My medical record",
+    "Height(in meters)": "Height (in meters)",
+    "allergies": "Medication allergies",
+    "none": "None",
+    "smoker": "Smoker",
+    "medical_conditions": "Medical conditions",
+    "disease": "Endometriosis,anemia",
+    "identification": "Identification type",
+    "ballot_num": "ID number",
+    "your_recent_achievement": "Your most recent achievement",
+    "your_vital_signs": "Your Vital Signs",
+    "your_latest_result": "Your latest results:",
+    "address": "Addresses",
+    "payment_method": "Payment methods",
+    "complete_your_medical_record": "Complete your Medical Record",
+    "history": "History",
+    "update_success": "Profile updated successfully",
+    "passport": "Passport",
+    "id": "ID",
+    "id_dui": "ID or DUI",
+    "last_lecture": "Last reading:",
+    "profile_success_update": "Profile updated successfully.",
+    "error_on_update": "An error occurred while updating your profile.",
+    "update_date": "Update avatar"
+  },
+  "plan": {
+    "my_plans": "My EasyMD Plan",
+    "my_benefits": "My benefits",
+    "basic": "Basic Plan",
+    "plus": "Plus Plan",
+    "premium": "Premium Plan",
+    "pediatrico": "Pediatric Plan",
+    "adult": "Adult",
+    "younger": "Minor",
+    "see_other_plan": "See other plans",
+    "buy_plan_for_other": "Add another beneficiary for",
+    "my_beneficiary": "My beneficiaries",
+    "new_beneficiary": "New beneficiary",
+    "delete_beneficiary": "Are you sure you want to delete \n this beneficiary?",
+    "unlimited_consultations": "Unlimited medical and psychological consultations",
+    "discount_pharmacy": "Pharmacy discounts",
+    "discount_laboratory": "Laboratory discounts",
+    "discount_network": "Specialist network discounts",
+    "discount_dentist": "Dentist discounts",
+    "discount_imaging": "Up to 40% on Imaging",
+    "metabolic": "Hemoglobin 1AC tests, lipid and metabolic profile.",
+    "test": "BHC, urine and stool tests included.",
+    "vital_signs": "Vital Signs",
+    "meditate": "Meditation",
+    "add_details": "Add your new beneficiary's data,",
+    "discount_family": "Up to 3 family members included",
+    "discount_service": "EasyMD service discounts",
+    "summary_order": "Order Summary",
+    "next_credit": "Next debit",
+    "cancel_my_plan": "Cancel my plan",
+    "proceed_cancel_plan": "Yes, I want to cancel my plan",
+    "proceed_downgrade_plan": "Yes, I want to change my plan",
+    "cancel_my_req": "No, I want to keep my plan",
+    "confirm_change": "Are you sure you want to change\n your EasyMD Plan?",
+    "not_benefits_available": "When changing your EasyMD plan the following\n benefits will no longer be available:",
+    "no_plans": "No plans available",
+    "monthly": "Monthly",
+    "yearly": "Annual",
+    "month": "month",
+    "year": "year",
+    "current_plan": "This is your current plan",
+    "buy_plan": "Buy {{name}} Plan",
+    "change_plan": "Change your plan",
+    "upgrade_plan": "Upgrade your plan",
+    "header_title": "EasyMD Plans",
+    "adult_alt": "Adult",
+    "younger_alt": "Minor",
+    "add_details_alt": "Please add the beneficiary's data",
+    "birth_date_required": "Birth date is required.",
+    "gender_required": "Gender is a required field.",
+    "blood_group_required": "Blood group is a required field.",
+    "primary_holder": "Plan holder"
+  },
+  "payment_history": {
+    "header": "Payment history",
+    "last_7days": "Last 7 days",
+    "last_30days": "Last 30 days",
+    "last_90days": "Last 90 days",
+    "specific_month": "Specific month and year",
+    "month": "Month",
+    "year": "Year",
+    "payment_proof": "Payment receipt",
+    "bill_detail": "Billing details",
+    "pay_method": "Payment Method",
+    "auth_num": "Authorization No.",
+    "order_detail": "Order details",
+    "month_specific": "Specific Month",
+    "filter_by": "Filter by",
+    "month_placeholder": "January...",
+    "year_placeholder": "2023...",
+    "no_transactions": "You haven't made any payments yet"
+  },
+  "payment_method": {
+    "header": "Payment methods",
+    "add_payment_method": "Add payment method",
+    "empty_payment_method": "You don't have any payment methods yet",
+    "complete_the_details": "Complete the debit or credit card details \n you want to add. We accept:",
+    "name_on_card": "Name on card",
+    "number_on_card": "Card number",
+    "cvv": "CVV",
+    "complete_address_details": "Complete the debit or credit card details you want to add. We accept:",
+    "month": "Month",
+    "year": "Year",
+    "country": "Country",
+    "city": "City",
+    "address": "Address",
+    "confirm_delete_card": "Are you sure you want to delete\nthis card?"
+  },
+  "favorite": {
+    "favorites": "Favorites",
+    "expert": "Specialists",
+    "services": "Services"
+  },
+  "activity": {
+    "activity": "Activity",
+    "appointments": "Consultations",
+    "appointment1": "Immediate",
+    "appointment2": "Specialists",
+    "orders": "Orders",
+    "requests": "Requests",
+    "complete": "Completed",
+    "in_progress": "In progress",
+    "show_coupon": "View coupon",
+    "rate": "Rate",
+    "show_detail": "Track",
+    "empty_list": "You don't have any activity yet",
+    "canceled": "Canceled",
+    "rate_appointment": "Rate your order",
+    "in_process": "In progress",
+    "your_invoice": "Your Invoice"
+  },
+  "Specialists": {
+    "specialist": "Specialists"
+  },
+  "easyMdId": {
+    "id": "EasyMD Id",
+    "user_benefit": "My Beneficiaries",
+    "primary_holder": "Holder",
+    "beneficiary": "Beneficiary",
+    "plan_type": "Plan type",
+    "company": "Company",
+    "my_beneficiaries": "My beneficiaries",
+    "no_beneficiaries": "No beneficiaries available",
+    "add_beneficiary": "Add a beneficiary",
+    "add_extra_beneficiary": "Add another beneficiary for $3"
+  },
+  "lab_test": "Included tests",
+  "user_especialist": "Included specialists",
+  "Wellness": {
+    "productos": "Products",
+    "servicios": "Services"
+  },
+  "order_status": {
+    "order": "Order",
+    "estimate_arrival": "Estimated arrival",
+    "received": "Order Received",
+    "preparation": "Order in preparation",
+    "on_the_way": "Order on the way",
+    "address": "Delivery Address",
+    "order_heading": "Your coupon details",
+    "date_time": "Time and date",
+    "billing": "Billing",
+    "mode": "Modality",
+    "in_person": "In person",
+    "order_details": "Service details",
+    "order_cancelled": "Your order has been canceled!"
+  },
+  "address": {
+    "my_address": "My addresses",
+    "delete_address": "Are you sure you want to delete \n this address?",
+    "new_address": "New address",
+    "find_address": "Search an address",
+    "pin_the_place": "Place the pin on the location where we'll deliver your orders",
+    "address_details": "Address details",
+    "no_address": "You don't have any addresses yet",
+    "search_placeholder": "Search an address",
+    "address": "Address",
+    "nickname": "Nickname",
+    "locationReference": "Location reference",
+    "houseNum": "House or apartment number",
+    "municipality": "Municipality",
+    "department": "Department",
+    "shipping_address": "Shipping address",
+    "consult_address": "Office address",
+    "success_update_default_address": "Default address updated successfully",
+    "success_update_address": "Address updated successfully",
+    "error": "Something went wrong",
+    "delete_address_success": "Address deleted successfully",
+    "nickname_placeholder": "Maria's house...",
+    "locationReference_placeholder": "Black gate house...",
+    "register_address": "You must have a default address to continue."
+  },
+  "cart": {
+    "orderStarted": "Order started",
+    "you_alredy_start_order": "You already started an order. Do you want to cancel your current order and create a new one with this company?",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "doctor": {
+    "about_specialist": "About your specialist",
+    "office_address": "Office address",
+    "profile_specialist": "Your Specialist's Profile",
+    "search_placeholder": "Search for what you need...",
+    "search_placeholder1": "Search for what you need...",
+    "registration": "Registration",
+    "languages": "Languages"
+  },
+  "coupon": {
+    "coupon_description": "*Once you complete your purchase you'll receive a file containing your coupon.",
+    "active": "The coupon is not active.",
+    "expired": "The coupon has expired.",
+    "no_uses": "The coupon has no available uses left.",
+    "invalid_type": "The coupon is not valid for this transaction type.",
+    "applied_success": "The coupon has been applied successfully."
+  },
+  "drawer": {
+    "my_profile": "My EasyMD Profile",
+    "my_plans": "My EasyMD Plan",
+    "easyMD_plans": "EasyMD Plans",
+    "transaction_history": "Payment History"
+  },
+  "Prescription": {
+    "alert_title": "Sorry",
+    "alert_description": "Prescription not yet loaded for this appointment."
+  },
+  "alert": {
+    "payment_card_alert_heading": "Select card.",
+    "payment_card_alert_message": "Select the ATM card to continue.",
+    "address_alert_heading": "ADDRESS.",
+    "address_alert_message": "Select the address to continue.",
+    "contact_number_alert_heading": "Contact number required.",
+    "contact_number_alert_message": "Provide us with a number where we can keep you updated."
+  },
+  "notify": {
+    "beneficiary_payment_failed": "Beneficiary payment failed"
+  },
+  "version": "Version",
+  "coupons": {
+    "heading": "Coupons",
+    "more_info": "More information",
+    "empty_list": "We can't find products nearby :(",
+    "no_data": "We don't have active coupons in your area."
+  },
+  "prescription": {
+    "title": "Prescription",
+    "your_receipt": "Your prescription",
+    "patient": "Patient",
+    "cita": "Appointment",
+    "date_time": "Date and time",
+    "reason": "Appointment reason",
+    "diagnosis": "Diagnosis",
+    "register": "Register",
+    "register_number": "Reg.",
+    "date_time_rewind": "Time and date",
+    "modality": "Modality",
+    "video_call": "Video call",
+    "chat": "Chat",
+    "recomendations": "Recommendations",
+    "medication": "Medication",
+    "exams": "Exams",
+    "every": "every",
+    "hours": "hours",
+    "general_notes": "General notes",
+    "no_info": "The prescription has no information",
+    "for": "for",
+    "days": "days"
+  },
+  "waiting_call_moodal": {
+    "heading": "Wait online",
+    "title": "Wait online to receive the doctor's call"
+  },
+  "chatScreen": {
+    "chatBox_placeholder": "Write a message...",
+    "empty_chat": "No messages yet",
+    "media_message": "sending..."
+  },
+  "schedulling_calender": {
+    "heading": "Appointment modality",
+    "virtual": "Virtual",
+    "present": "In person",
+    "error": "Error",
+    "selectDate_Error": "Please select the appointment date.",
+    "selectTime_error": "Please select the appointment time.",
+    "reason_error": "Please add the appointment reason.",
+    "inPerson_doctor_not_present": "This specialist doesn't have the in-person consultation option enabled, they only receive virtual consultations",
+    "doctor_not_offer_this": "This specialist doesn't offer this consultation modality."
+  },
+  "feedback_screen": {
+    "rating_Error": "consultation rate should not be 0",
+    "rating2_Error": "doctor rate should not be 0",
+    "btnTitle": "Done",
+    "input_label": "Leave us your feedback",
+    "title1": "How did you feel?",
+    "title2": "What did you think of the consultation?",
+    "title3": "What did you think of the doctor's attention?"
+  },
+  "medical_consultation": {
+    "heading": "Medical consultation",
+    "innerTitle": "Connecting with the doctor",
+    "innerDesc": "Your consultation will start soon!",
+    "belowTitle": "Fact of the day:",
+    "belowDesc": "Exercising regularly reduces the risk of chronic diseases.",
+    "camera_info": "To enjoy a better experience in your video calls, remember to grant camera access.",
+    "audio_info": "To enjoy a better experience in your video calls, remember to grant microphone access."
+  },
+  "labs": {
+    "total": "Oops! You've already used your test this month.",
+    "total_desc": "If you need another one, remember we provide the best laboratory discounts.",
+    "add": "Go to laboratories"
+  },
+  "medical_appointment": {
+    "go_to_config": "Go to settings",
+    "grant_permission": "Grant permission",
+    "verify_microphone": "Verifying microphone permission",
+    "verify_camera": "Verifying camera permission",
+    "test_audio_video": "Test audio and video",
+    "granted_permission": "Permission granted",
+    "looking_permissions": "Checking permissions",
+    "is_camera_ok": "Can you see yourself?",
+    "heading_modal": "Your consultation is ready!",
+    "message_modal": "Remember you must provide the necessary permissions for the best experience.",
+    "go_to_appointment": "Enter consultation"
+  },
+  "optic": {
+    "no_data": "We didn't find nearby optical shops."
+  },
+  "dental_clinic": {
+    "no_data": "We didn't find nearby dental clinics."
+  },
+  "wellness_product": {
+    "no_data": "We didn't find nearby wellness products."
+  },
+  "wellness_service": {
+    "no_data": "We didn't find nearby wellness services."
+  },
+  "physiotherapy": {
+    "no_data": "We didn't find physiotherapy near you."
+  },
+  "clinics": {
+    "no_data": "We didn't find clinics near you."
+  },
+  "waiting_room": {
+    "are_you_sure": "Are you sure you want to cancel?",
+    "reschedule_advice": "If you cancel, you'll need to schedule again. If you've already paid, contact support to reschedule."
+  },
+  "commons": {
+    "close": "Close"
+  },
+  "videoCall": {
+    "loading": "Loading video call...",
+    "loading_call": "Loading..."
+  },
+  "include": "Included",
+  "detail_box": {
+    "consult_name": "{{consultName}} Consultation",
+    "no_doctor_assigned": "No doctor assigned",
+    "completed": "Completed",
+    "scheduled": "Scheduled",
+    "cancelled": "Canceled",
+    "assigning": "Assigning...",
+    "not_paid": "Not paid",
+    "not_started": "Not started",
+    "reschedule": "Reschedule?",
+    "view_details": "View details",
+    "view_prescription": "View prescription",
+    "generating_prescription": "Generating prescription",
+    "rate_consultation": "Rate your consultation"
+  },
+  "user_detail_box": {
+    "age": "Age",
+    "sex": "Sex",
+    "easymd_id": "EasyMD ID"
+  },
+  "about_your_day": {
+    "specialist_directory": "Specialist \n Directory",
+    "feeling_status": "Mood status",
+    "update_feeling_status": "Update your mood status",
+    "updated": "Updated:"
+  },
+  "rateYourOrder": {
+    "ready": "Ready!",
+    "youHaveYourProducts": "You have your products",
+    "rateOrder": "Rate your order"
+  },
+  "atmDetails": {
+    "methodOfPayment": "Payment Method",
+    "addPaymentMethod": "Add a Payment Method"
+  },
+  "contactNumber": {
+    "title": "Contact number",
+    "placeholder": "Enter your contact number",
+    "updateButton": "Update"
+  },
+  "error": {
+    "unexpected": "An unexpected error occurred.",
+    "title": "Error",
+    "not_file_type_supported": "The file type you are trying to upload is not allowed."
+  },
+  "discount_code": "Discount code",
+  "cancel": "Don't use",
+  "redeem": "Redeem",
+  "select_card": {
+    "payment_options": "Payment options",
+    "no_cards_available": "No cards available",
+    "add_new_card": "Add a new card"
+  },
+  "app_name": "EasyMD",
+  "app_name_app": "EasyMD app",
+  "appointment": {
+    "call": "Call",
+    "in_person": "In person",
+    "chat": "Chat",
+    "billing": "Billing",
+    "date_time": "Time and date",
+    "mode": "Modality",
+    "video_call": "Video call",
+    "specialist_appointment": "Specialist appointment",
+    "your_billing": "Your Invoice",
+    "billing_details": "Billing details",
+    "payment_method": "Payment Method",
+    "authorization_number": "Authorization No.",
+    "order_details": "Order details"
+  },
+  "of": "of",
+  "service_details": {
+    "title": "Service details"
+  },
+  "subtotal": "Subtotal",
+  "shipping": "Shipping",
+  "easyMd_discount": "EasyMD Discount",
+  "coupon_discount": "Discount coupon",
+  "total": "Total",
+  "time_slot": {
+    "availableHours": "Available Hours"
+  },
+  "product_search": {
+    "searching": "Searching..."
+  },
+  "primary_button": {
+    "wait_appointment": "Wait for consultation",
+    "cancel_appointment": "Cancel consultation"
+  },
+  "delivery_not_available": {
+    "time_message": "Delivery time is from {{startTime}} to {{endTime}}",
+    "company_closed_message": "The company is closed, only the product list can be viewed",
+    "continue_message": "Do you want to continue?",
+    "no_button": "No",
+    "close_button": "Close",
+    "yes_continue_button": "Yes, continue"
+  },
+  "product_price_details": {
+    "session_quantity_label": "Session quantity:",
+    "in_person": "In person"
+  },
+  "meditation": {
+    "welcome_message": "Hello!",
+    "inhale": "Inhale",
+    "hold": "Hold",
+    "exhale": "Exhale",
+    "repeat": "Let's go again \n 1, 2, 3...",
+    "once_more": "Once more...",
+    "enjoy": "Enjoy",
+    "relax_description": "This is a moment to relax a \n little and free your thoughts from the day...",
+    "private_space_description": "For a better experience, connect \n your headphones, find a private space and \n get comfortable.",
+    "focus_description": "Close your eyes and focus all your attention \n on your breathing...",
+    "attention_description": "If you get distracted, bring your attention back to \n your breathing.",
+    "start_button": "Start",
+    "next_button": "Next",
+    "done_button": "Done",
+    "message_all_temporal": "Everything is temporary, let's live one day at a time."
+  },
+  "terms": {
+    "title": "TELEMEDICINE SERVICE TERMS AND CONDITIONS"
+  },
+  "vitals": {
+    "initializing": "Initializing, please wait...",
+    "status": {
+      "interference": "Interference detected",
+      "calibrating": "Calibrating",
+      "success": "Success",
+      "recalibrating": "Recalibrating"
+    },
+    "errorTitle": "Error",
+    "errorMessage": "Contact support, something went wrong",
+    "uploaded": "Your vital signs have been scanned",
+    "cameraDeniedTitle": "Camera permission denied",
+    "cameraDeniedMessage": "Allow camera from phone settings",
+    "exitConfirmTitle": "Are you sure you want to exit?",
+    "exitConfirmMessage": "This vital reading will be canceled",
+    "exitCancel": "Don't leave",
+    "exitDiscard": "Discard",
+    "title": "Vital signs",
+    "history": "History",
+    "readVitals": "Read your vital signs",
+    "bpm": "Heart Rate",
+    "rr": "Respiratory Rate",
+    "oxygen": "Oxygen",
+    "bloodPressure": "Blood Pressure",
+    "stress": "Stress",
+    "results": "Results",
+    "header": "Vital Signs",
+    "monitor": "Monitor your vital signs",
+    "wellbeing": "Take care of your general wellbeing day and night",
+    "disclaimerTitle": "Disclaimer",
+    "disclaimerText": "The intended use of this technology is to enhance health and wellness awareness. It is not intended to diagnose, mitigate, prevent or treat any disease, any disorder, symptom or physical anomaly.",
+    "today": "Today",
+    "this_week": "This week",
+    "this_month": "This month",
+    "average": "Average",
+    "max": "Maximum",
+    "min": "Minimum",
+    "heart_rate": "Heart Rate",
+    "respiratory_rate": "Respiratory Rate",
+    "blood_pressure": "Blood Pressure",
+    "title_current": "Your heart rate today",
+    "last_update": "Your last vital signs reading was on {{date}}. You can keep your history updated using your EasyMD app.",
+    "read_vitals": "Read your vital signs"
+  },
+  "vitals2": {
+    "title": "Get in position",
+    "instructions": [
+      "Make sure there's light to see your face",
+      "Place your device on a firm surface in front of you",
+      "Make sure there's light to see your face"
+    ]
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "description": "Get answers to your most common questions about our services",
+    "general_questions": "General Questions",
+    "easyMD_coupons": "EasyMD Coupons",
+    "easyCreditos": "EasyCreditos"
+  },
+  "beneficiary": {
+    "mts": "mtr.",
+    "pounds": "Pounds"
+  },
+  "plan_upgrade_cart": {
+    "upgrade_to_plan": "Upgrade to EasyMD {{plan}} plan",
+    "amount_left": "*Amount corresponding to the upgrade in the remaining days with your current plan."
+  },
+  "cancel_page_final": {
+    "feedback_thank_you": "Your feedback will help us improve and continue providing health."
+  },
+  "cancel_plan": {
+    "title": "We're sad to see you go :( \n Can you help us improve?",
+    "subtitle": "Why are you canceling your plan?",
+    "select_all": "Select all that apply",
+    "reason_price": "Subscription price",
+    "reason_benefits": "Subscription benefits",
+    "reason_performance": "App performance",
+    "reason_not_using": "I'm not using my benefits",
+    "reason_other": "Other reason",
+    "other_reason_label": "Write another reason*",
+    "other_reason_placeholder": "Lorem ipsum dolor...",
+    "question": "Would you subscribe again?",
+    "yes": "Yes",
+    "no": "No",
+    "feedback_label": "How can we improve? \n Leave us your feedback*",
+    "feedback_placeholder": "Lorem ipsum dolor...",
+    "resubscribe_time": "When would you subscribe again?*"
+  },
+  "country_modal": {
+    "select_country": "Select your country!"
+  },
+  "pick_file": {
+    "operation_canceled_title": "Operation canceled",
+    "operation_canceled_message": "No file was selected.",
+    "picker_in_progress_title": "Selection in progress",
+    "picker_in_progress_message": "A picker is already open. Please try again.",
+    "unable_to_open_title": "Cannot open file",
+    "unable_to_open_message": "The selected file type is not supported.",
+    "too_large_file_message": "The maximum file size allowed is 5MB.",
+    "too_large_size_file": "The file is too large."
+  },
+  "addresses": {
+    "continue": "Continue"
+  },
+  "camera": {
+    "no_device_found": "Device error",
+    "no_device_found_description": "Cannot access the camera"
+  },
+  "errors": {
+    "something_went_wrong": "Something went wrong",
+    "information": "Information",
+    "email_is_not_editable": "Email is not editable"
+  }
+}

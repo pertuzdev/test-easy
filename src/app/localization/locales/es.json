@@ -1,0 +1,861 @@
+{
+  "change-language": "Cambiar idioma",
+  "welcome": "Bienvenido a mi aplicación",
+  "skip": "Saltar",
+  "search": "Busca lo que necesitas…",
+  "other": "Otro",
+  "steps": "Pasos",
+  "your_state": "Tu estado",
+  "Error": {
+    "somthing_went_wrong": "Algo salió mal. Inténtalo de nuevo",
+    "buttonPrimary": "Inténtalo de nuevo",
+    "buttonSecondary": "Contacta a soporte para otros métodos de pago",
+    "ErrorText": "Hubo un problema con tu método de pago. Por favor, verifica la información ingresada o intenta con otro método de pago.",
+    "we_sorry": "Lo sentimos",
+    "we_dont_have_product": "No contamos con ese producto, pero puedes acceder a una consulta médica y preguntar por una alternativa"
+  },
+  "form": {
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "cell_phone": "Celular",
+    "confirm_your_password": "Confirma tu contraseña",
+    "cnf_password_8_charcters": "confirmar La contraseña debe tener al menos 8 caracteres",
+    "password_8_Characters": "La contraseña debe tener al menos 8 caracteres",
+    "password_not_match": "Las contraseñas no coinciden",
+    "confirmed_password_required": "confirmar contraseña es un campo obligatorio"
+  },
+  "ServiciesEasyMd": "Servicios EasyMd",
+  "welcome_screen": {
+    "welcome_to_easyMD": "Bienvenido a EasyMD",
+    "start_taking_better_care": "Cuidarte nunca fue tan fácil. \nRegístrate o accede a tu cuenta.",
+    "or_login_width": "o inicia sesión con:",
+    "by_continuing_you_are_agreeing": "Al continuar, estás aceptando los ",
+    "terms_and_conditions": "Términos y condiciones ",
+    "and_the": "y la ",
+    "privacy_policy": "Política de privacidad",
+    "by_easyMD": " de EasyMD",
+    "select_country": "Selecciona tu pais",
+    "select_nationality": "Selecciona nacionalidad"
+  },
+  "SplashScreen": {
+    "enjoy_unlimited_consultations": "Disfruta de Consultas Ilimitadas con médicos y psicólogos",
+    "access_a_directory_with_the_best": "Accede a un directorio con los mejores especialistas",
+    "rceive_your_pharmacy": "Recibe tu farmacia, laboratorio y mucho más, hasta tu hogar. "
+  },
+  "SignUp": {
+    "add_your_data": "Añade tus datos",
+    "or_login": "O inicia sesión",
+    "phone_number_validation": "El número de teléfono no es válido.",
+    "nationality_validation": "Se requiere nacionalidad",
+    "success": "Registro exitoso",
+    "apple_signin_failed": "Apple Sign-In failed - no identify token returned",
+    "gender_validation": "Se requiere el tipo de identificación"
+  },
+  "medical_history": {
+    "heading": "Cuéntanos sobre tus \nCondiciones Medicas",
+    "allergies_label": "Alergias a medicamentos",
+    "condition_label": "Condiciones médicas",
+    "login": "Volver a Ficha Medica",
+    "allergies_search_placeholder": "Alergias de búsqueda",
+    "condition_search_placeholder": "condiciones De Búsqueda",
+    "condition_placeholder": "Condiciones médicas"
+  },
+  "forget_password": {
+    "heading": "Reestablecimiento de contraseña",
+    "message": "Te hemos enviando un correo electrónico con un enlace para reestablecer tu contraseña."
+  },
+  "changePassword": {
+    "heading": "Cambio de controsia",
+    "message": " Te hemos enviado un correo electrónico con un enlace para cambiar tu contraseña, no olvides revisar tu spam",
+    "current": "Contraseña actual",
+    "new": "Nueva contraseña",
+    "confirm": "Confirmar Contraseña"
+  },
+  "personal": {
+    "name": "Nombre",
+    "last_name": "Apellido",
+    "birth_date": "Fecha de nacimiento",
+    "complete_your_medical_record": " Completa tu Ficha Medica",
+    "identification_card": "Cédula *",
+    "gender": "Género",
+    "sex": "Sexo",
+    "female": "Femenino",
+    "nationality": "Nacionalidad",
+    "male": "Masculino",
+    "height": "Altura",
+    "meters": "Metros",
+    "weight": "Peso",
+    "pounds": "Libras",
+    "blood_type": "Tipo de sangre",
+    "following": "Siguiente",
+    "habits": "Hábitos",
+    "return_topersonal": "Volver a Datos Personales",
+    "residence": "País de residencia",
+    "blood_type_alt": "Grupo sanguíneo"
+  },
+  "MoreMedicalInfo": {
+    "ready": "¡Listo!",
+    "welcome_to_easyMD": "Bienvenido a EasyMD"
+  },
+  "dashboard": {
+    "hello": "¡Hola",
+    "lab_placeholder": "Limpiezas dentales...",
+    "clinic_placeholder": "Busca tus servicios",
+    "fisiotheripia_placeholder": "Vitaminas, Ungüento...",
+    "about_your_day": "Acerca de tu día",
+    "Estresado": "Estresado",
+    "services_EasyMd": "Servicios EasyMD",
+    "services_Consultas": "Consultas Inmediatas",
+    "Consultant_24/7": "Consulta médica 24/7",
+    "pshycologist_consultant": "Consultas psicológicas ilimitadas",
+    "pediatric_coosultant": "Consultas pediátricas inmediatas",
+    "Pharmacy": "Farmacias",
+    "Easylab": "Easylab",
+    "Imaging": "Imagenologia",
+    "Agenda_con_Especialistas": "Agenda con Especialistas",
+    "Clinic": "Clinicas",
+    "Physiotherapy": "Fisioterapia",
+    "odontology": "Odontología",
+    "Wellness": "Wellness",
+    "Vital_Signs": "Signos Vitales",
+    "Meditate": "Medita",
+    "Order_again": "¡Pidelo de nuevo!",
+    "need_today": "Busca lo que necesitas…",
+    "no_search_item": "No encontramos resultados para \n  tu búsqueda. Inténtalo de nuevo.",
+    "bundles": "Paquetes",
+    "active_appointment": "Tienes una consulta en curso",
+    "go_back": "Volver",
+    "get_medical_plan": "Adquiere tu plan médico aquí",
+    "view_plans": "Ver planes",
+    "no_active_plan_title": "!Ups! No tienes un plan activo",
+    "no_active_plan_message": "Si deseas acceder a este servicio, debes comprar un plan",
+    "go_to_plans": "Ir a mis planes",
+    "single_consultation_message": "Puedes hacer una consulta sin comprar un plan pagando el precio de la consulta",
+    "buy_consultation": "Comprar consulta individual",
+    "see_all": "Ver todo",
+    "see_less": "Ver menos"
+  },
+  "Cart": {
+    "Trolley": "Carrito",
+    "Family_Pharmacy": "Farmacia Familiar",
+    "Confirm_order": "Confirma tu pedido",
+    "confirm_appointment": "Confirma tu cita",
+    "subTotal": "Subtotal",
+    "discount": "Descuento EasyMD",
+    "shipping": "Envío",
+    "total": "Total",
+    "summary_Order": "Resumen de tu Pedido",
+    "trolley": "Carrito",
+    "family_pharmacy": "Family Pharmacy",
+    "offerDescription": "Adquiere un plan EasyMD y empieza a ahorrar.",
+    "offerTitle": "Psst! Podrias ahorrarte",
+    "pay_now": "Pagar ahora"
+  },
+  "Header": {
+    "Pharmacy": "Farmacias"
+  },
+  "Search": {
+    "search_item": "¿Que necesitas hoy?"
+  },
+  "Pharmacy": {
+    "top_Rated": "Mejores Puntuados",
+    "no_Data": "No encontramos farmacias cercanas.",
+    "order_Heading": "¡Déjanos saber como estuvo tu \n pedido!",
+    "service_heading": "¿Qué te pareció el servicio?",
+    "recommend": "¿Recomendarías EasyMD?",
+    "leave_comment": "Déjanos tus comentarios"
+  },
+  "Laboratory": {
+    "no_Data": "No encontramos laboratorios cercanos."
+  },
+  "primary_Button": {
+    "save": "Guardar",
+    "Add_to_cart": "Agregar al Carrito",
+    "Buy_now": "Comprar ahora",
+    "save_changes": "Guardar cambios",
+    "change_password": "Cambia tu contraseña",
+    "following": "Siguiente",
+    "to_schedule": "Agregar",
+    "sig": "sig",
+    "track_order": "Rastrea tu orden",
+    "contact_support": "Contacta a soporte",
+    "start_your_phsyco_consultion": "Inicia tu consulta psicológica",
+    "add_new_address": "Agrega una dirección",
+    "add_other_address": "Agrega una nueva dirección",
+    "eliminate": "Eliminar",
+    "history": "Historial",
+    "cancel": "Cancelar",
+    "salir": "Salir",
+    "continue": "Continuar",
+    "begin": "Empieza",
+    "login": "Iniciar sesión",
+    "go_appointment": "Agenda tu cita",
+    "go_for_coupon": "Agregar al Carrito",
+    "dounload_your_coupon": "Descarga tu cupón",
+    "see_plan": "Revisa nuestros planes",
+    "pay_now": "Pagar ahora",
+    "rate_order": "Calificar la compra",
+    "go_to_address": "Ir a Mis Direcciones.",
+    "ready": "Listo"
+  },
+  "pedometer": {
+    "pedometer": "Podómetro",
+    "your_activity_today": "Tu actividad de hoy",
+    "steps_today": "¡Tus pasos de hoy!",
+    "steps": "Pasos",
+    "achievement": "Tus logros ",
+    "message": "Alcanzar hasta 10,000 pasos al día es una inversión en tu salud. Camina regularmente y reduce el riesgo de enfermedades crónicas.",
+    "monday": "Lunes 2/10",
+    "tuesday": "Martes 3/10",
+    "wednesday": "Miércoles 4/10",
+    "thursday": "Jueves 5/10",
+    "friday": "Viernes 6/10",
+    "saturday": "Sábado 7/10",
+    "sunday": "Domingo 8/10",
+    "total_steps_this_week": "Total de pasos esta semana"
+  },
+  "medical_consult": {
+    "appointment": "Consulta médica",
+    "almost_there": "¡Ya casi estamos contigo!",
+    "query_reason": "Cuéntanos la razón de tu consulta *",
+    "contact_method": "Método de contacto*",
+    "video_call": "Videollamada",
+    "doctor_message": "Para brindarte una mejor atención, compartiremos tu ficha médica con el doctor que te estará atendiendo.",
+    "start_medical_consultion": "Empezar consulta médica",
+    "update_your_medical_record": "Actualiza tu ficha médica",
+    "chat": "Chat",
+    "discription": "Para brindarte una mejor atención, compartiremos tu ficha médica con el doctor que te estará atendiendo.",
+    "error": "Este campo no puede estar vacío.",
+    "add_beneficiary": "Agregar beneficiario",
+    "pay_consultation": "Pagar consulta médica",
+    "try_also": "Intentar de todas maneras",
+    "method_of_contact": "Método de contacto*",
+    "for_whom": "¿Para quién es la consulta?",
+    "share_medical_record": "Para brindarte una mejor atención, \n compartiremos tu ficha médica con el doctor \n que te estará atendiendo.",
+    "no_beneficiaries": "No tienes beneficiarios menores de edad registrados. \n Por favor, agrega un beneficiario para continuar."
+  },
+  "Login": {
+    "login": "Inicia Sesion",
+    "password": "Contraseña *",
+    "forget_password": "¿Olvidaste tu contraseña?",
+    "enter_email": "Introduce tu correo electrónico",
+    "reset_password": "Reestablece tu contraseña",
+    "success": "Inicio de sesión exitoso",
+    "failed": "Credenciales incorrectas"
+  },
+  "mood_tracker": {
+    "state": "Estado",
+    "feel_today": "¿Cómo te sientes hoy?",
+    "week_mood": "Tu ánimo de la semana",
+    "status_history": "Historial de estado",
+    "no_data_exist": "No hay registros disponibles",
+    "happy": "feliz",
+    "normal": "Normal",
+    "stress": "Estresado",
+    "sad": "Triste",
+    "Angry": "Enojado",
+    "stress_and_sad_heading": "¿Podemos ayudarte?",
+    "happy_and_normal_heading": "¡Qué bien!",
+    "stres_and_sad_message": "Nuestra última lectura indica una emoción que puedes conversar con un psicólogo para sentirte mejor. Recuerda que tienes consultas ilimitadas.",
+    "happy_and_normal_message": "Nos alegra saber que te sientes así. Sigue ingresando tu registro diariamente para tener información que nos permita cuidar tu salud mental.",
+    "angry_message": "Nuestra última lectura indica que estas “enojado”, todas las emociones son válidas. Recuerda que tienes acceso a consultas psicólogas ilimitadas dentro de nuestra app. Agenda tu cita y cambia tu estado de ánimo a feliz",
+    "not_data": "No hay datos existentes",
+    "last_scan": "Última lectura :"
+  },
+  "profile": {
+    "easyMd_profile": "Tu perfil EasyMD",
+    "identifyCode": "Numero de Identificación *",
+    "profile_data": "Mis datos",
+    "medical_data": "Mi ficha médica",
+    "Height(in meters)": "Altura (en metros)",
+    "allergies": "Alergias a medicamentos",
+    "none": "Ninguna",
+    "smoker": "Fumador",
+    "medical_conditions": "Condiciones médicas",
+    "disease": "Endometriosis,anemia",
+    "identification": "Tipo de identificación",
+    "ballot_num": "Numero de cédula",
+    "your_recent_achievement": "Tu logro más reciente",
+    "your_vital_signs": "Tus Signos Vitales",
+    "your_latest_result": "Tus últimos resultados:",
+    "address": "Direcciones",
+    "payment_method": "Métodos de pago",
+    "complete_your_medical_record": "Completa tu Ficha Médica",
+    "history": "Historial",
+    "update_success": "Perfil actualizado con éxito",
+    "passport": "Pasaporte",
+    "id": "Cedula/ID",
+    "id_dui": "Cédula o DUI",
+    "last_lecture": "Última lectura:",
+    "profile_success_update": "Perfil actualizado con éxito.",
+    "error_on_update": "Ocurrió un error al actualizar tu perfil.",
+    "update_date": "Actualizar avatar"
+  },
+  "plan": {
+    "my_plans": "Mi plan EasyMD",
+    "my_benefits": "Mis beneficios",
+    "basic": "Plan Básico",
+    "plus": "Plan Plus",
+    "premium": "Plan Premium",
+    "pediatrico": "Plan Pediátrico",
+    "adult": "Mayor de edad",
+    "younger": "Menor de edad",
+    "see_other_plan": "Ver otros planes",
+    "buy_plan_for_other": "Añade otro beneficiario por",
+    "my_beneficiary": "Mis beneficiarios",
+    "new_beneficiary": "Nuevo beneficiario",
+    "delete_beneficiary": "¿Estás seguro que deseas eliminar \n esta beneficiario?",
+    "unlimited_consultations": "Consultas médicas y psicológicas ilimitadas",
+    "discount_pharmacy": "Descuentos en farmacias",
+    "discount_laboratory": "Descuentos en laboratorios",
+    "discount_network": "Descuentos en red de especialistas",
+    "discount_dentist": "Descuentos con dentistas",
+    "discount_imaging": "Hasta 40% en Imagenología",
+    "metabolic": "Exámenes hemoglobina 1AC, perfil lipídico y metabólico.",
+    "test": "Exámenes BHC, orina y heces incluidos.",
+    "vital_signs": "Signos Vitales",
+    "meditate": "Meditación",
+    "add_details": "Añade los datos de tu nuevo beneficiario,",
+    "discount_family": "Hasta 3 miembros de familia incluidos",
+    "discount_service": "Descuentos en servicios EasyMD",
+    "summary_order": "Resumen de tu Pedido",
+    "next_credit": "Próximo debito",
+    "cancel_my_plan": "Cancelar mi plan",
+    "proceed_cancel_plan": "Si, deseo cancelar mi plan",
+    "proceed_downgrade_plan": "Si, deseo cambiar mi plan",
+    "cancel_my_req": "No, quiero conservar mi plan",
+    "confirm_change": "¿Estás seguro que deseas cambiar\n tu Plan EasyMD?",
+    "not_benefits_available": "Al cambiar tu plan EasyMD los siguientes\n beneficios ya no estarán disponibles:",
+    "no_plans": "No hay planes disponibles",
+    "monthly": "Mensual",
+    "yearly": "Anual",
+    "month": "mes",
+    "year": "año",
+    "current_plan": "Este es tu plan actual",
+    "buy_plan": "Comprar Plan {{name}}",
+    "change_plan": "Cambia tu plan",
+    "upgrade_plan": "Mejora tu plan",
+    "header_title": "Planes EasyMD",
+    "adult_alt": "Adulto",
+    "younger_alt": "Menor",
+    "add_details_alt": "Por favor, agrega los datos del beneficiario",
+    "birth_date_required": "La fecha de nacimiento es obligatoria.",
+    "gender_required": "El género es un campo obligatorio.",
+    "blood_group_required": "El grupo sanguíneo es un campo obligatorio.",
+    "primary_holder": "Titular del plan"
+  },
+  "payment_history": {
+    "header": "Historial de pagos",
+    "last_7days": "Ultimos 7 dias",
+    "last_30days": "Ultimos 30 dias",
+    "last_90days": "Ultimos 90 dias",
+    "specific_month": "Mes y año específico",
+    "month": "Mes",
+    "year": "Año",
+    "payment_proof": "Comprobante de pago",
+    "bill_detail": "Detalles de facturación",
+    "pay_method": "Método de Pago",
+    "auth_num": "No. de autorización",
+    "order_detail": "Detalles de la orden",
+    "month_specific": "Mes Específico",
+    "filter_by": "Filtrar por",
+    "month_placeholder": "Enero...",
+    "year_placeholder": "2023...",
+    "no_transactions": "Todavía no has realizado pagos"
+  },
+  "payment_method": {
+    "header": "Métodos de pago",
+    "add_payment_method": "Añadir método de pago",
+    "empty_payment_method": "Todavía no tienes métodos de pago",
+    "complete_the_details": "Completa los datos de la tarjeta de debito o \n credito que deseas agregar. Aceptamos:",
+    "name_on_card": "Nombre en la tarjeta",
+    "number_on_card": "Numero de tarjeta ",
+    "cvv": "CVV",
+    "complete_address_details": "Completa los datos de la tarjeta de debito o credito que deseas agregar. Aceptamos:",
+    "month": "Mes",
+    "year": "Año",
+    "country": "País",
+    "city": "Ciudad",
+    "address": "Dirección",
+    "confirm_delete_card": "¿Estás seguro que deseas eliminar\nesta tarjeta?"
+  },
+  "favorite": {
+    "favorites": "Favoritos",
+    "expert": "Especialistas",
+    "services": "Servicios"
+  },
+  "activity": {
+    "activity": "Actividad",
+    "appointments": "Consultas",
+    "appointment1": "Inmediatas",
+    "appointment2": "Especialistas",
+    "orders": "Ordenes",
+    "requests": "Pedidos",
+    "complete": "Completada",
+    "in_progress": "En progreso",
+    "show_coupon": "Ver cupón",
+    "rate": "Calificar",
+    "show_detail": "Rastrear",
+    "empty_list": "Todavía no tienes actividad",
+    "canceled": "Cancelada",
+    "rate_appointment": "Califica tu pedido",
+    "in_process": "En curso",
+    "your_invoice": "Tu Factura"
+  },
+  "Specialists": {
+    "specialist": "Especialistas"
+  },
+  "easyMdId": {
+    "id": "EasyMd Id",
+    "user_benefit": "Mis Beneficiarios",
+    "primary_holder": "Titular",
+    "beneficiary": "Beneficiario",
+    "plan_type": "Tipo de plan",
+    "company": "Empresa",
+    "my_beneficiaries": "Mis beneficiarios",
+    "no_beneficiaries": "No hay beneficiarios disponibles",
+    "add_beneficiary": "Añade un beneficiario",
+    "add_extra_beneficiary": "Añade otro beneficiario por $3"
+  },
+  "lab_test": "Exámenes incluidos",
+  "user_especialist": "Especialistas incluidos",
+  "Wellness": {
+    "productos": "Productos",
+    "servicios": "Servicios"
+  },
+  "order_status": {
+    "order": "Orden",
+    "estimate_arrival": "Llegada estimada",
+    "received": "Orden Recibida",
+    "preparation": "Orden en preparación",
+    "on_the_way": "Orden en camino",
+    "address": "Dirección de Entrega",
+    "order_heading": "Detalles de tu cupón",
+    "date_time": "Hora y fecha",
+    "billing": "Facturación",
+    "mode": "Modalidad",
+    "in_person": "Presencial",
+    "order_details": "Detalles del servicio",
+    "order_cancelled": "¡Tu orden ha sido cancelada!"
+  },
+  "address": {
+    "my_address": "Mis direcciones",
+    "delete_address": "¿Estás seguro que deseas eliminar \n esta dirección?",
+    "new_address": "Nueva dirección",
+    "find_address": "Busca una dirección",
+    "pin_the_place": "Fija el pin en el lugar al que llevaremos tus pedidos",
+    "address_details": "Detalles de la dirección",
+    "no_address": "Todavía no tienes direcciones",
+    "search_placeholder": "Busca una dirección",
+    "address": "Direccion",
+    "nickname": "Apodo",
+    "locationReference": "Referencia del lugar",
+    "houseNum": "Numero de casa o apartamento ",
+    "municipality": "Municipio",
+    "department": "Departamento",
+    "shipping_address": "Dirección de envío",
+    "consult_address": "Dirección de consultorio",
+    "success_update_default_address": "Actualización de dirección predeterminada exitosamente",
+    "success_update_address": "Dirección actualizada con éxito",
+    "error": "Algo salió mal",
+    "delete_address_success": "Dirección eliminada exitosamente",
+    "nickname_placeholder": "Casa de Maria...",
+    "locationReference_placeholder": "Casa de verjas negras...",
+    "register_address": "Debes tener una dirección por defecto para continuar."
+  },
+  "cart": {
+    "orderStarted": "Orden iniciada",
+    "you_alredy_start_order": "Ya inicias un pedido. ¿Desea cancelar su pedido actual y crear uno nuevo con esta empresa?",
+    "yes": "Sí",
+    "no": "No"
+  },
+  "doctor": {
+    "about_specialist": "Acerca de tu especialista",
+    "office_address": "Dirección de consultorio",
+    "profile_specialist": "Perfil de tu Especialista",
+    "search_placeholder": "Busca lo que necesitas…",
+    "search_placeholder1": "Busca lo que necesitas…",
+    "registration": "Registro",
+    "languages": "Idiomas"
+  },
+  "coupon": {
+    "coupon_description": "*Una vez completes tu compra recibirás un archivo conteniendo tu cupón.",
+    "active": "El cupón no está activo.",
+    "expired": "El cupón ha expirado.",
+    "no_uses": "El cupón ya no tiene usos disponibles.",
+    "invalid_type": "El cupón no es válido para este tipo de transacción.",
+    "applied_success": "El cupón se ha aplicado correctamente."
+  },
+  "drawer": {
+    "my_profile": "Mi perfil EasyMD",
+    "my_plans": "Mi plan EasyMD",
+    "easyMD_plans": "Planes EasyMD",
+    "transaction_history": "Historial de pagos"
+  },
+  "Prescription": {
+    "alert_title": "Lo siento",
+    "alert_description": "Receta aún no cargada para esta cita."
+  },
+  "alert": {
+    "payment_card_alert_heading": "Seleccionar tarjeta.",
+    "payment_card_alert_message": "Seleccione la tarjeta de cajero automático para continuar.",
+    "address_alert_heading": "DIRECCIÓN.",
+    "address_alert_message": "Seleccione la dirección para continuar.",
+    "contact_number_alert_heading": "Numero de contacto requerido.",
+    "contact_number_alert_message": "Bríndanos un número con el que podamos mantenerte al día."
+  },
+  "notify": {
+    "beneficiary_payment_failed": "El pago del beneficiario fracasó"
+  },
+  "version": "Versión",
+  "coupons": {
+    "heading": "Cupones",
+    "more_info": "Mas información",
+    "empty_list": "No podemos encontrar productos cerca :(",
+    "no_data": "No tenemos cupones activos en tu área."
+  },
+  "prescription": {
+    "title": "Prescripción",
+    "your_receipt": "Tu receta",
+    "patient": "Paciente",
+    "cita": "Cita",
+    "date_time": "Fecha y hora",
+    "reason": "Razón de la cita",
+    "diagnosis": "Diagnóstico",
+    "register": "Registro",
+    "register_number": "Registro.",
+    "date_time_rewind": "Hora y fecha",
+    "modality": "Modalidad",
+    "video_call": "Videollamada",
+    "chat": "Chat",
+    "recomendations": "Recomendaciones",
+    "medication": "Medicación",
+    "exams": "Exámenes",
+    "every": "cada",
+    "hours": "horas",
+    "general_notes": "Notas generales",
+    "no_info": "La receta no tiene información",
+    "for": "por",
+    "days": "días"
+  },
+  "waiting_call_moodal": {
+    "heading": "Espera en línea",
+    "title": "Espera en línea para recibir la llamada del doctor"
+  },
+  "chatScreen": {
+    "chatBox_placeholder": "Escribe un mensaje...",
+    "empty_chat": "Ningún mensaje todavía",
+    "media_message": "enviando..."
+  },
+  "schedulling_calender": {
+    "heading": "Modalidad de la cita",
+    "virtual": "Virtual",
+    "present": "Presencial",
+    "error": "Error",
+    "selectDate_Error": "Por favor seleccione la fecha de la cita.",
+    "selectTime_error": "Por favor seleccione la hora de la cita.",
+    "reason_error": "Por favor agregue el motivo de la cita.",
+    "inPerson_doctor_not_present": "Est@ especialista no tiene la opción de consulta presencial habilitada, solo recibe consultas virtuales",
+    "doctor_not_offer_this": "Este especialista no ofrece esta modalidad de consulta."
+  },
+  "feedback_screen": {
+    "rating_Error": "la tasa de consulta no debe ser 0",
+    "rating2_Error": "la tarifa del médico no debe ser 0",
+    "btnTitle": "Listo",
+    "input_label": "Déjanos tus comentarios",
+    "title1": "¿Cómo te sentiste?",
+    "title2": "¿Qué te pareció la consulta?",
+    "title3": "¿Qué te pareció la atención del doctor?"
+  },
+  "medical_consultation": {
+    "heading": "Consulta médica",
+    "innerTitle": "Conectando con la doctora",
+    "innerDesc": "¡Pronto empieza tu consulta!",
+    "belowTitle": "Dato del día:",
+    "belowDesc": "Hacer ejercicio regularmente reduce el riesgo de enfermedades crónicas.",
+    "camera_info": "Para disfrutar de una mejor experiencia en tus videollamadas, recuerda otorgar acceso a la cámara.",
+    "audio_info": "Para disfrutar de una mejor experiencia en tus videollamadas, recuerda otorgar acceso al micrófono."
+  },
+  "labs": {
+    "total": "¡Ups! Ya usaste tu examen de este mes.",
+    "total_desc": "Si necesitas otro adicional, recuerda que te brindamos los mejores descuentos en laboratorios.",
+    "add": "Ir a laboratorios"
+  },
+  "medical_appointment": {
+    "go_to_config": "Ir a configuración",
+    "grant_permission": "Otorgar permiso",
+    "verify_microphone": "Verificando permiso del micrófono",
+    "verify_camera": "Verificando permiso de la cámara",
+    "test_audio_video": "Probar audio y video",
+    "granted_permission": "Permiso otorgado",
+    "looking_permissions": "Verificando permisos",
+    "is_camera_ok": "Puedes verte?",
+    "heading_modal": "¡Tu consulta está lista!",
+    "message_modal": "Recuerda que debes proporcionar los permisos necesarios para obtener la mejor experiencia.",
+    "go_to_appointment": "Entrar a la consulta"
+  },
+  "optic": {
+    "no_data": "No encontramos opticas cercanas."
+  },
+  "dental_clinic": {
+    "no_data": "No encontramos clínicas dentales cercanas."
+  },
+  "wellness_product": {
+    "no_data": "No encontramos productos wellnes cercanos."
+  },
+  "wellness_service": {
+    "no_data": "No encontramos servicios wellnes cercanos."
+  },
+  "physiotherapy": {
+    "no_data": "No encontramos fisioterapia cerca de ti."
+  },
+  "clinics": {
+    "no_data": "No encontramos clínicas cerca suyo."
+  },
+  "waiting_room": {
+    "are_you_sure": "¿Estás seguro de que deseas cancelar?",
+    "reschedule_advice": "Si cancelas, deberás agendar de nuevo. Si ya pagaste, contacta a soporte para reprogramar."
+  },
+  "commons": {
+    "close": "Cerrar"
+  },
+  "videoCall": {
+    "loading": "Cargando la video llamada...",
+    "loading_call": "Cargando..."
+  },
+  "include": "Incluido",
+  "detail_box": {
+    "consult_name": "Consulta {{consultName}}",
+    "no_doctor_assigned": "Sin doctor asignado",
+    "completed": "Completada",
+    "scheduled": "Agendada",
+    "cancelled": "Cancelada",
+    "assigning": "Asignando...",
+    "not_paid": "Sin pagar",
+    "not_started": "No iniciada",
+    "reschedule": "¿Reagendamos?",
+    "view_details": "Ver detalles",
+    "view_prescription": "Ver receta",
+    "generating_prescription": "Generando receta",
+    "rate_consultation": "Califica tu consulta"
+  },
+  "user_detail_box": {
+    "age": "Edad",
+    "sex": "Sexo",
+    "easymd_id": "ID de EasyMD"
+  },
+  "about_your_day": {
+    "specialist_directory": "Directorio de \n Especialistas",
+    "feeling_status": "Estado de ánimo",
+    "update_feeling_status": "Actualiza tu estado de ánimo",
+    "updated": "Actualizado:"
+  },
+  "rateYourOrder": {
+    "ready": "¡Listo!",
+    "youHaveYourProducts": "Ya tienes tus productos",
+    "rateOrder": "Califica tu orden"
+  },
+  "atmDetails": {
+    "methodOfPayment": "Método de Pago",
+    "addPaymentMethod": "Añade un método de Pago"
+  },
+  "contactNumber": {
+    "title": "Número de contacto",
+    "placeholder": "Digite su número de contacto",
+    "updateButton": "Actualizar"
+  },
+  "error": {
+    "unexpected": "Ocurrió un error inesperado.",
+    "title": "Error",
+    "not_file_type_supported": "El tipo de archivo que está intentando cargar no está permitido."
+  },
+  "discount_code": "Código de descuento",
+  "cancel": "No usar",
+  "redeem": "Canjear",
+  "select_card": {
+    "payment_options": "Opciones de pago",
+    "no_cards_available": "No hay tarjetas disponibles",
+    "add_new_card": "Agregar una tarjeta"
+  },
+  "app_name": "EasyMD",
+  "app_name_app": "EasyMD app",
+  "appointment": {
+    "call": "Llamada",
+    "in_person": "Presencial",
+    "chat": "Chat",
+    "billing": "Facturación",
+    "date_time": "Hora y fecha",
+    "mode": "Modalidad",
+    "video_call": "Videollamada",
+    "specialist_appointment": "Cita con especialista",
+    "your_billing": "Tu Factura",
+    "billing_details": "Detalles de facturación",
+    "payment_method": "Método de Pago",
+    "authorization_number": "No. de autorización",
+    "order_details": "Detalles de la orden"
+  },
+  "of": "de",
+  "service_details": {
+    "title": "Detalles del servicio"
+  },
+  "subtotal": "Subtotal",
+  "shipping": "Envío",
+  "easyMd_discount": "Descuento EasyMD",
+  "coupon_discount": "Cupón de descuento",
+  "total": "Total",
+  "time_slot": {
+    "availableHours": "Horas Disponibles"
+  },
+  "product_search": {
+    "searching": "Buscando..."
+  },
+  "primary_button": {
+    "wait_appointment": "Esperar la consulta",
+    "cancel_appointment": "Cancelar la consulta"
+  },
+  "delivery_not_available": {
+    "time_message": "El tiempo de entrega es de {{startTime}} a {{endTime}}",
+    "company_closed_message": "La empresa está cerrada, solo se puede ver la lista de productos",
+    "continue_message": "¿Quieres continuar?",
+    "no_button": "No",
+    "close_button": "Cerrar",
+    "yes_continue_button": "Sí, continuar"
+  },
+  "product_price_details": {
+    "session_quantity_label": "Cantidad de sesiones:",
+    "in_person": "Presencial"
+  },
+  "meditation": {
+    "welcome_message": "¡Hola!",
+    "inhale": "Inhala",
+    "hold": "Retengamos",
+    "exhale": "Exhala",
+    "repeat": "Vamos de nuevo \n 1, 2, 3... ",
+    "once_more": "Una vez más...",
+    "enjoy": "Disfruta",
+    "relax_description": "Este es un momento para relajarte un \n poco y liberar tus pensamientos del día...",
+    "private_space_description": "Para una mejor experiencia, conecta \n tus audífonos, busca un espacio privado y \n ponte cómodo.",
+    "focus_description": "Cierra tus ojos y enfoca toda tu atención \n en tu respiración...",
+    "attention_description": "Si te distraes, regresa tu atención a \n la respiración.",
+    "start_button": "Empieza",
+    "next_button": "Siguiente",
+    "done_button": "Listo",
+    "message_all_temporal": "Todo es temporal, vivamos un día a la vez."
+  },
+  "terms": {
+    "title": "TÉRMINOS Y CONDICIONES DEL SERVICIO DE TELEMEDICINA"
+  },
+  "vitals": {
+    "initializing": "Inicializando, por favor espera...",
+    "status": {
+      "interference": "Interferencia detectada",
+      "calibrating": "Calibrando",
+      "success": "Éxito",
+      "recalibrating": "Recalibrando"
+    },
+    "errorTitle": "Error",
+    "errorMessage": "Póngase en contacto con soporte, algo salió mal",
+    "uploaded": "Sus signos vitales han sido escaneados",
+    "cameraDeniedTitle": "Permiso de cámara denegado",
+    "cameraDeniedMessage": "Permita la cámara desde la configuración del teléfono",
+    "exitConfirmTitle": "¿Está seguro que desea salir?",
+    "exitConfirmMessage": "Esta lectura de vitales se cancelará",
+    "exitCancel": "No te vayas",
+    "exitDiscard": "Desechar",
+    "title": "Signos vitales",
+    "history": "Historial",
+    "readVitals": "Lee tus signos vitales",
+    "bpm": "Ritmo Cardíaco",
+    "rr": "Frecuencia Respiratoria",
+    "oxygen": "Oxígeno",
+    "bloodPressure": "Presión Sanguínea",
+    "stress": "Estrés",
+    "results": "Resultados",
+    "header": "Signos Vitals",
+    "monitor": "Monitorea tus signos vitales",
+    "wellbeing": "Cuida tu bienestar general día y noche",
+    "disclaimerTitle": "Descargo de responsabilidad",
+    "disclaimerText": "El uso previsto de esta tecnología es mejorar la conciencia sobre la salud y bienestar. No pretende diagnosticar, mitigar, prevenir o tratar cualquier enfermedad, cualquier trastorno, síntoma o anomalía física.",
+    "today": "Hoy",
+    "this_week": "Esta semana",
+    "this_month": "Este mes",
+    "average": "Promedio",
+    "max": "Máximo",
+    "min": "Mínimo",
+    "heart_rate": "Ritmo Cardíaco",
+    "respiratory_rate": "Frecuencia Respiratoria",
+    "blood_pressure": "Presión Sanguínea",
+    "title_current": "Tu ritmo cardíaco hoy",
+    "last_update": "Tu última lectura de signos vitales fue el {{date}}. Puedes mantener tu historial actualizado usando tu app EasyMD.",
+    "read_vitals": "Lee tus signos vitales"
+  },
+  "vitals2": {
+    "title": "Ponte en posición",
+    "instructions": [
+      "Asegúrate que haya luz para ver tu cara",
+      "Pon tu dispositivo en una superficie firme enfrente de ti",
+      "Asegúrate que haya luz para ver tu cara"
+    ]
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes",
+    "description": "Obtén respuestas acerca de tus dudas más comunes sobre nuestros servicios",
+    "general_questions": "Preguntas Generales",
+    "easyMD_coupons": "Cupones EasyMD",
+    "easyCreditos": "EasyCreditos"
+  },
+  "beneficiary": {
+    "mts": "mtr.",
+    "pounds": "Libras"
+  },
+  "plan_upgrade_cart": {
+    "upgrade_to_plan": "Mejora a plan EasyMD {{plan}}",
+    "amount_left": "*Monto correspondiente a la mejora en los días restantes con tu plan actual."
+  },
+  "cancel_page_final": {
+    "feedback_thank_you": "Tus comentarios nos ayudarán a mejorar y seguir brindando salud."
+  },
+  "cancel_plan": {
+    "title": "Nos entristece que te vayas :( \n ¿Nos ayudas a mejorar?",
+    "subtitle": "¿Por qué estás cancelando tu plan?",
+    "select_all": "Elige todas las que apliquen",
+    "reason_price": "Precio de la suscripción",
+    "reason_benefits": "Beneficios de la suscripción",
+    "reason_performance": "Rendimiento de la aplicación",
+    "reason_not_using": "No estoy usando mis beneficios",
+    "reason_other": "Otra razón",
+    "other_reason_label": "Escribe otra razón*",
+    "other_reason_placeholder": "Lorem ipsum dolor...",
+    "question": "¿Volverías a suscribirte?",
+    "yes": "Sí",
+    "no": "No",
+    "feedback_label": "¿Cómo podemos mejorar? \n Déjanos tus comentarios*",
+    "feedback_placeholder": "Lorem ipsum dolor...",
+    "resubscribe_time": "¿En qué momento volverías a suscribirte?*"
+  },
+  "country_modal": {
+    "select_country": "¡Selecciona tu país!"
+  },
+  "pick_file": {
+    "operation_canceled_title": "Operación cancelada",
+    "operation_canceled_message": "No se seleccionó ningún archivo.",
+    "picker_in_progress_title": "Selección en curso",
+    "picker_in_progress_message": "Ya hay un selector abierto. Intenta nuevamente.",
+    "unable_to_open_title": "No se puede abrir el archivo",
+    "unable_to_open_message": "El tipo de archivo seleccionado no es compatible.",
+    "too_large_size_file": "El archivo es demasiado grande.",
+    "too_large_file_message": "El tamaño máximo permitido para el archivo es de 5 MB."
+  },
+  "addresses": {
+    "continue": "Continuar"
+  },
+  "camera": {
+    "no_device_found": "Error del dispositivo",
+    "no_device_found_description": "No se puede acceder a la cámara"
+  },
+  "errors": {
+    "something_went_wrong": "Algo salió mal",
+    "information": "Información",
+    "email_is_not_editable": "El correo electrónico no se puede editar"
+  }
+}

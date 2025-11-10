@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyAPkyofMCxb-T4oZnqOmE4rkezF5KToH_s</string>
+	<key>GCM_SENDER_ID</key>
+	<string>403855463288</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.ios.easymd</string>
+	<key>PROJECT_ID</key>
+	<string>easychats-d150e</string>
+	<key>STORAGE_BUCKET</key>
+	<string>easychats-d150e.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:403855463288:ios:20a27a98ea62db11926e8d</string>
+	<key>DATABASE_URL</key>
+	<string>https://easychats-d150e-default-rtdb.firebaseio.com</string>
+</dict>
+</plist>

@@ -1,0 +1,31 @@
+export { default as DropIcon } from './icons/DropIcon.svg';
+export { default as ArrowDown } from './icons/ArrowDown.svg';
+export { default as CartIcon } from './CartIcon.png';
+export { default as Logo } from './logo.png';
+
+// Lottie
+export { default as PharmacyLottie } from './lottie/PharmacyLottie.json';
+export { default as PharmacyLoadingLottie } from './lottie/PharmacyLoadingLottie.json';
+export { default as EspecialistasLottie } from './lottie/EspecialistasLottie.json';
+export { default as EspecialistasLoading } from './lottie/EspecialistasLoading.json';
+export { default as LaboratoriosLottie } from './lottie/LaboratoriosLottie.json';
+export { default as LaboratoriosLoadingLottie } from './lottie/LaboratoriosLoadingLottie.json';
+export { default as ClinicasLottie } from './lottie/ClinicasLottie.json';
+export { default as ClinicasLoadingLottie } from './lottie/ClinicasLoadingLottie.json';
+export { default as FisioterapiaLottie } from './lottie/FisioterapiaLottie.json';
+export { default as WellnessProductLottie } from './lottie/WellnessProductLottie.json';
+export { default as WellnessLoadingLottie } from './lottie/WellnessLoadingLottie.json';
+export { default as OdontologiaLottie } from './lottie/OdontologiaLottie.json';
+export { default as OdontologiaLoadingLottie } from './lottie/OdontologiaLoadingLottie.json';
+export { default as CuponesOrderConfirmationLottie } from './lottie/CuponesOrderConfirmationLottie.json';
+export { default as MeditaLottie } from './lottie/MeditaLottie.json';
+export { default as LoadingCircle } from './lottie/LoadingCircle.json';
+export { default as SignUp1Lottie } from './lottie/SignUp1Lottie.json';
+export { default as SignUp2Lottie } from './lottie/SignUp2Lottie.json';
+export { default as SignUp3Lottie } from './lottie/SignUp3Lottie.json';
+export { default as SandTimer } from './lottie/SandTimer.json';
+export { default as AddressesLottie } from './lottie/AddressesLottie.json';
+export { default as ripple } from './lottie/ripple.json';
+export { default as Live } from './lottie/Live.json';
+export { default as BeneficiaryLottie } from './lottie/BeneficiaryLottie.json';
+export { default as PurchasePlanLottie } from './lottie/PurchasePlanLottie.json';

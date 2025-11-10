@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "403855463288",
+    "firebase_url": "https://easychats-d150e-default-rtdb.firebaseio.com",
+    "project_id": "easychats-d150e",
+    "storage_bucket": "easychats-d150e.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:403855463288:android:e068435d490bbb2d926e8d",
+        "android_client_info": {
+          "package_name": "com.easymdv2.android"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwQ6VYE9fEVRrkRKghgXNOlxaaNy7ROeg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

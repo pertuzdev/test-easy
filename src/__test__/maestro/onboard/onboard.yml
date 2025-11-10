@@ -1,0 +1,101 @@
+appId: com.easymdv2.android
+---
+- launchApp:
+    appId: com.easymdv2.android
+
+- assertVisible: "Bienvenido a EasyMD. Tu compañero de salud móvil."
+
+- tapOn:
+    text: "siguiente"
+
+- assertVisible:
+    text: "Nos alegra mucho que estes aca. Exploremos juntos las opciones que te ofrecemos para cuidar tu salud."
+
+- tapOn:
+    text: "Empezar tutorial"
+
+- assertVisible:
+    text: "Consultas Inmediatas"
+
+- assertVisible:
+    text: "Con EasyMD tienes acceso a consultas inmediatas en linea."
+
+- tapOn:
+    text: "siguiente"
+
+- assertVisible:
+    text: "Elige entre consultas medicas, psicológicas y pediátricas. Habla con un doctor en linea, obtén tu diagnostico y receta medica."
+
+- tapOn:
+    text: "siguiente"
+
+- assertVisible:
+    text: "Asi de fácil es cuidar tu salud desde donde estes con EasyMD!"
+
+- tapOn:
+    text: "siguiente"
+
+- assertVisible:
+    text: "Estado de ánimo"
+
+- assertVisible:
+    text: "Podrás llevar un registro de tus emociones diariamente."
+
+- tapOn:
+    text: "siguiente"
+
+- assertVisible:
+    text: "Registra tu estado de animo diariamente, esto nos ayudara a saber cuando brindarte la ayuda que necesitas."
+
+- tapOn:
+    text: "siguiente"
+
+- assertVisible: "Servicios EasyMD"
+- assertVisible: "Encuentra farmacias, especialistas, laboratorios y mucho mas."
+
+- tapOn:
+    text: "siguiente"
+
+- assertVisible: "Desde la sección Farmacias, ordena tus medicamentos y productos de una selección de tus farmacias mas cercanas."
+
+- tapOn:
+    text: "siguiente"
+
+- assertVisible: "Desde EasyLab, podrás agendar tus citas de laboratorio a domicilio. Disfruta de realizar tus pruebas desde la comodidad de tu hogar."
+
+- tapOn:
+    text: "siguiente"
+
+- assertVisible: "Desde Agenda con Especialistas, accederás a un amplio directorio de especialistas médicos con los que podrás agendar tu cita."
+
+- tapOn:
+    text: "siguiente"
+
+- assertVisible: "En Clínicas, encontraras un directorio con clínicas de todo tipo con las cuales podrás agendar tu cita, virtual o presencial."
+
+- tapOn:
+    text: "siguiente"
+
+- assertVisible: "¿Necesitas apoyo luego de una lesión? En nuestra sección de Fisioterapia encontraras a clínicas especializadas."
+
+- tapOn:
+    text: "siguiente"
+
+- assertVisible: "¿Hora de una limpieza dental? Encuentra clínicas odontológicas en la sección Odontología y agenda tu cita."
+
+- tapOn:
+    text: "siguiente"
+
+- assertVisible: "¿Estresado? Encuentra nuestra sección Medita e inicia una sesión de meditación guiada desde la app."
+
+- tapOn:
+    text: "siguiente"
+
+- assertVisible: "¿Aun tienes dudas?"
+- assertVisible: "Contactanos directo a nuestra linea de Whatsapp."
+- assertVisible: "7872-6684"
+- assertVisible: "Terminar tutorial"
+
+- tapOn:
+    text: "Terminar tutorial"
+

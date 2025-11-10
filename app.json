@@ -1,0 +1,9 @@
+{
+  "displayName": "EasyMD",
+  "name": "mobile",
+  "expo": {
+    "name": "mobile",
+    "slug": "mobile",
+    "version": "3.3.0"
+  }
+}
